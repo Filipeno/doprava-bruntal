@@ -1,0 +1,19 @@
+<!doctype html><html lang="cs"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Kamionová doprava Bruntál: tři návrhy webu</title><meta name="description" content="Ukázkový návrh webu dopravní firmy z Bruntálu ve třech variantách, s e-shopem, logem a správou."><link rel="icon" href="ikona.svg" type="image/svg+xml"><style>
+*{box-sizing:border-box;margin:0}body{font:16px/1.4 "Segoe UI",Roboto,sans-serif;background:#d8dadd;color:#1b1d21;height:100vh;height:100dvh;display:flex;flex-direction:column}
+nav{display:flex;flex-wrap:wrap;gap:8px 10px;align-items:center;padding:10px 16px;background:#fff}
+button{font:inherit;min-height:42px;padding:8px 14px;border:1px solid #777;background:#fff;color:inherit;border-radius:6px;cursor:pointer}
+button[aria-pressed=true]{background:#1b1d21;color:#fff}:focus-visible{outline:3px solid #1769c2;outline-offset:2px}
+[data-v=sprava]{margin-left:14px;border:2px solid #1769c2;color:#0f4f97;font-weight:600}[data-v=sprava][aria-pressed=true]{background:#1769c2;color:#fff}
+#t{margin-left:auto}main{flex:1;min-height:0;display:flex;justify-content:center}iframe{border:0;background:#fff;width:100%;height:100%}.m iframe{width:390px;max-width:100%}
+@media(max-width:1300px){#t{display:none}}
+@media(max-width:700px){#m,#o,button i{display:none}nav{gap:6px;padding:8px;flex-wrap:nowrap}button{padding:8px 0;flex:1}[data-v=loga]{flex:1.4}[data-v=sprava]{margin:0;flex:1.7}}
+button i{font-style:normal}
+</style></head><body><nav aria-label="Varianty návrhu"><button data-v="a" data-t="Fotka z okolí a rychlá poptávka hned nahoře">A<i>: Na cestě</i></button><button data-v="b" data-t="Web jako plachta kamionu, palety si naložíte">B<i>: Plachta</i></button><button data-v="c" data-t="Směrová tabule, klepnutím zjistíte cenu trasy">C<i>: Ukazatel</i></button><button data-v="loga" data-t="Tři návrhy loga, ke každé variantě jeden">Loga</button><button data-v="sprava" data-t="Texty, zboží i fotky si měníte sami">Správa<i> webu</i></button><button id="m" aria-pressed="false">Zobrazit jako na mobilu</button><a id="o" href="a.html" target="_blank" rel="noopener">Otevřít na celou stránku</a><span id="t"></span></nav><main><iframe title="Vybraná varianta"></iframe></main><script>
+var f=document.querySelector('iframe'),b=[].slice.call(document.querySelectorAll('[data-v]')),o=document.getElementById('o'),t=document.getElementById('t'),m=document.getElementById('m');
+function oznac(v){b.forEach(function(e){var je=e.dataset.v===v;e.setAttribute('aria-pressed',je);if(je)t.textContent=e.dataset.t})}
+b.forEach(function(x){x.onclick=function(){f.contentWindow.location.replace(x.dataset.v+'.html');oznac(x.dataset.v)}});
+// Do správy a zpět vedou i odkazy uvnitř stránek, lišta se podle nich srovná.
+f.onload=function(){try{var n=f.contentWindow.location.pathname.split('/').pop();if(!/\.html$/.test(n))return;oznac(n.replace('.html',''));o.href=n}catch(e){}};
+m.onclick=function(){m.setAttribute('aria-pressed',document.body.classList.toggle('m'))};
+f.src='a.html';oznac('a');
+</script></body></html>

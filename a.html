@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="cs"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Kamionová doprava Bruntál, varianta A</title><meta name="description" content="Kamionová doprava z Bruntálu: celé kamiony, dokládky a pravidelné svozy. Ukázkový návrh webu s poptávkou a e-shopem."><meta property="og:title" content="Kamionová doprava Bruntál"><meta property="og:description" content="Ukázkový návrh webu dopravní firmy."><link rel="icon" href="ikona.svg" type="image/svg+xml"><link rel="stylesheet" href="pisma/a.css"><link rel="stylesheet" href="zaklad.css"><link rel="stylesheet" href="a.css"></head>
+<body data-varianta="a">
+<div class="ukazka"><div class="obal"><p>Varianta A. Název, logo, ceny, kontakty, zboží i fotky jsou ukázková data.</p><a href="sprava.html">Vyzkoušet správu webu</a></div></div>
+<header class="obal hlavicka"><a class="logo" href="#obsah" data-logo="a"><span data-t="nazev"></span></a><nav aria-label="Hlavní"><a href="#sluzby">Služby</a><a href="#eshop">E-shop</a><a href="#kontakt">Kontakt</a></nav><button type="button" class="do-kosiku">Košík (<span>0</span>)</button></header>
+<main id="obsah">
+<section class="uvod"><div class="text"><h1 data-t="nadpis"></h1><p data-t="uvod"></p><a data-tel href="tel:"></a></div><img data-foto="hlavni" data-sizes="(max-width:900px) 100vw, 60vw" alt="">
+<form id="rychla"><p><label for="r-odkud">Odkud</label><input id="r-odkud" name="odkud" value="Bruntál"></p><p><label for="r-kam">Kam</label><input id="r-kam" name="kam" placeholder="město"></p><p><label for="r-co">Co vezeme</label><input id="r-co" name="co" placeholder="např. 6 palet"></p><button class="hlavni">Pokračovat v poptávce</button></form></section>
+<section id="sluzby" class="obal sluzby"><div><h2>Co pro vás odvezeme</h2><img data-foto="sluzby" data-sizes="(max-width:900px) 100vw, 480px" loading="lazy" alt=""></div><ul id="sluzby-seznam"></ul></section>
+<section class="onas"><img data-foto="onas" loading="lazy" alt=""><div class="obal"><p data-t="onas"></p></div></section>
+<section id="eshop" class="obal eshop"><h2>Potřeby k přepravě</h2><p>Ukázkový e-shop. Zboží si vyzvednete v Bruntále, nebo ho pošleme.</p><ul id="zbozi"></ul></section>
+<section id="kontakt" class="kontakt"><div class="obal"><div><h2>Poptejte dopravu</h2><div class="udaje"><a data-tel href="tel:"></a><a data-mail href="mailto:"></a><span data-t="hodiny"></span><span data-t="adresa"></span><a href="https://mapy.com/cs/zakladni?q=Brunt%C3%A1l" target="_blank" rel="noopener">Bruntál na Mapy.com</a></div></div><form id="poptavka"></form></div></section>
+</main>
+<footer class="pata"><div class="obal"><span data-t="nazev"></span><span>IČO <span data-t="ico"></span></span><span data-t="adresa"></span><a href="zdroje.html">Zdroje fotek</a></div></footer>
+<script src="data.js"></script><script src="spolecne.js"></script><script>W.$('#rychla').onsubmit=function(e){e.preventDefault();W.poptat({odkud:this.odkud.value,kam:this.kam.value,co:this.co.value})}</script>
+</body></html>

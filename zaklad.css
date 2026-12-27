@@ -1,0 +1,32 @@
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+body{font:17px/1.55 var(--pismo),sans-serif;color:var(--ink);background:var(--bg);overflow-wrap:break-word}
+img,svg{display:block;max-width:100%}img{height:auto}ul{list-style:none;padding:0}[hidden]{display:none!important}
+h1,h2,h3{line-height:1.12;text-wrap:balance}p{max-width:62ch}
+a{color:inherit;text-underline-offset:3px}button,input,select{font:inherit;color:inherit}button{cursor:pointer}
+:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.obal{max-width:1240px;margin:0 auto;padding:0 40px}
+.ukazka{background:var(--tmava);color:#fff;font-size:14px;line-height:1.35}.ukazka .obal{display:flex;justify-content:space-between;gap:16px;padding-top:9px;padding-bottom:9px}.ukazka p{max-width:none}.ukazka a{font-weight:700;white-space:nowrap;padding:3px 0;margin:-3px 0}
+.hlavicka{display:flex;align-items:center;gap:28px;padding-top:16px;padding-bottom:16px}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none;font-weight:800;font-size:23px;line-height:1;margin-right:auto}.logo svg{height:36px;width:auto;flex:none}
+.hlavicka nav{display:flex;gap:26px}.hlavicka nav a{padding:8px 0;text-decoration:none;font-weight:600}.hlavicka nav a:hover{text-decoration:underline}
+.do-kosiku{min-height:44px;padding:8px 16px;background:none;border:2px solid currentColor;border-radius:var(--r);font-weight:700}
+.hlavni{min-height:50px;padding:11px 24px;border:0;border-radius:var(--r);background:var(--akce);color:var(--na-akci);font-weight:750;font-size:18px}.hlavni:hover{background:var(--akce2)}
+#zbozi button{min-height:44px;padding:8px 18px;border:2px solid var(--ink);background:none;border-radius:var(--r);font-weight:700}#zbozi button:hover{background:var(--ink);color:#fff}
+label{display:block;font-weight:650;margin-bottom:5px}label i{font-style:normal;font-weight:400}
+input:not([type=range]):not([type=checkbox]):not([type=file]),select,textarea{font-family:inherit;width:100%;min-height:48px;padding:10px 12px;border:1.500px solid #6d747b;border-radius:var(--r);background:#fff;color:#16191c;font-size:17px}
+[aria-invalid=true]{border-color:#b00020!important;box-shadow:0 0 0 1px #b00020}.chyba{display:block;color:#a3001d;font-weight:600;margin-top:5px;font-size:15px}
+.pole{display:grid;grid-template-columns:1fr 1fr;gap:18px 20px;margin-bottom:22px}.pole .s{grid-column:1/-1}
+.pozn{font-size:15px;margin-top:12px}#stav,#kosik-stav{font-weight:650;margin-top:12px}
+.udaje{display:grid;gap:4px}.udaje a[data-tel]{font-size:30px;font-weight:800;line-height:1.25}
+.pata{font-size:15px;padding:26px 0}.pata .obal{display:flex;align-items:center;flex-wrap:wrap;gap:6px 26px}.pata a{padding:3px 0}
+.kresba svg{width:100%;height:auto}.k1{fill:var(--k1)}.k2{fill:var(--k2)}.k3{fill:none;stroke:var(--k1);stroke-width:1.800}.k4{fill:var(--k4)}.k5{fill:var(--k5)}.k6{fill:none;stroke:var(--k1);stroke-width:2.500}
+:root{--k1:#30373d;--k2:var(--zb);--k4:#9aa3aa;--k5:var(--zb2)}
+#hlaska{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--tmava);color:#fff;padding:12px 20px;border-radius:var(--r);font-weight:650;visibility:hidden;z-index:9;width:max-content;max-width:calc(100% - 32px)}#hlaska.je{visibility:visible}
+#kosik{margin:0 0 0 auto;height:100dvh;max-height:none;width:min(460px,100%);max-width:none;border:0;padding:24px 28px;background:#fff;color:var(--ink);overflow-y:auto}#kosik::backdrop{background:rgba(15,20,25,.55)}
+#kosik .hl{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}#kosik h2{font-size:30px}#kosik button:not(.hlavni){min-width:40px;min-height:40px;padding:4px 10px;background:none;border:1.500px solid #6d747b;border-radius:var(--r)}
+#kosik li{display:grid;grid-template-columns:1fr auto;gap:8px 14px;align-items:center;padding:14px 0;border-bottom:1px solid #c9ced2}#kosik .n{font-weight:700}#kosik .c{font-weight:700;text-align:right;grid-column:2;grid-row:1}#kosik .q{display:flex;align-items:center;gap:12px}#kosik li>button{justify-self:end;font-size:15px}
+#objednavka{display:grid;gap:16px;margin-top:18px}.celkem{display:flex;justify-content:space-between;font-size:22px;font-weight:700}
+@media(max-width:760px){.obal{padding:0 20px}.ukazka .obal{display:block}.ukazka a{display:inline-block;padding:4px 0}
+.hlavicka{flex-wrap:wrap;gap:6px 16px;padding-top:12px;padding-bottom:8px}.hlavicka nav{order:3;width:100%;justify-content:space-between;gap:10px}.logo{font-size:20px}.logo svg{height:30px}
+.pole{grid-template-columns:1fr}.hlavni{width:100%}.udaje a[data-tel]{font-size:27px}}
